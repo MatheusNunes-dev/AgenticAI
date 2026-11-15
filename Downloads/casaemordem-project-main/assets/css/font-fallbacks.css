@@ -1,0 +1,15 @@
+/* Use font families available on the device when the optional web fonts do not load. */
+.brand,
+.page-heading h1,
+.progress-copy b,
+.progress-percent,
+.section-heading h2,
+.task-title-row h3,
+.detail-title,
+.detail-heading,
+.review-card-info b,
+.admin-review-head h2,
+.review-instructions b,
+.reject-dialog h2 {
+  font-family: Arial, Helvetica, sans-serif;
+}
